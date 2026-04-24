@@ -12,7 +12,11 @@ Download Dev Containers extenstion in Visual Studio Code
 
 2. Opened the folder in Visual Studio Code.
 
-3. Added a Dev Container configuration:
+3. Looked up tutorial to how to properly set up Dev Containers and downloaded Docker. 
+https://code.visualstudio.com/docs/devcontainers/tutorial
+https://docs.docker.com/desktop/
+
+4. Added a Dev Container configuration:
    - Created a `.devcontainer` folder
    - Added a `devcontainer.json` file with the following configuration:
 
@@ -24,7 +28,8 @@ Download Dev Containers extenstion in Visual Studio Code
      },
      "remoteUser": "node"
    }
-4. Ran Dev Containers: Reopen In Container
-5. Made app.js in the root folder and wrote the following code (console.log("Hello, world!");)
-6. Saved the file
-7. Ran the app in terminal (node app.js)
+5. Ran Dev Containers: Reopen In Container
+6. Made app.js in the root folder and wrote the following code (console.log("Hello, world!");)
+7. Used AI to debug the files the possible issues
+8. Saved the file
+9. Ran the app in terminal (node app.js)
